@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Đối Soát Chấm Công Y Tế XML3",
+  "description": "Công cụ đối chiếu tự động dữ liệu khám chữa bệnh XML3 với danh mục chứng chỉ hành nghề (CCHN/GPHN) và xuất bảng chấm công Excel chuẩn biểu mẫu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
